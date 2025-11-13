@@ -1,3 +1,10 @@
-# Example
+We are about to make a commit without best practices.
 
-Learning about making commits
+hi 
+
+goodbye
+
+docs
+
+
+repositories, branches, commits, tags
